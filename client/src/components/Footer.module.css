@@ -1,0 +1,17 @@
+.footer{
+text-align: center;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+background-color: rgb(0, 0, 90);
+border-radius: 2px;
+border-color: rgb(0, 0 , 90);
+margin-top: auto;
+
+}
+.footerTitle{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: azure;
+}
+.footerCopyright{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: azure;
+}
