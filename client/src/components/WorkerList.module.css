@@ -1,0 +1,11 @@
+.WorkerListSection{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+}
+.workerListTitle{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(0, 0, 90);
+    font-size: 25px;
+}
