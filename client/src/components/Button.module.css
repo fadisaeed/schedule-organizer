@@ -1,0 +1,8 @@
+.buttonsize{
+    height: 40px;
+    width: 70px;
+}
+.resetButton{
+    background-color: blue;
+    color: white;
+}
