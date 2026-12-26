@@ -7,3 +7,9 @@ body{
     flex-direction: column;
     min-height: 100vh;
 }
+.container{
+    max-width: 1200px;
+    margin:0 auto;
+    padding: 5px;
+    flex: 1;
+}
