@@ -6,7 +6,7 @@ function Header() {
     <header className={styles.header}>
       <div className={styles.headerContent}>
       <img className={styles.calendarIcon} src={icon}/>
-       <h1 className={styles.projectTitle}> Schedule Organizer </h1>
+      <h1 className={styles.projectTitle}> Schedule Organizer </h1>
       </div>
     </header>
   )
