@@ -6,7 +6,6 @@ import Button from './Button'
 function Filters() {
   return (
     <section>
-      <h2>Search And Filters</h2>
         <div className={styles.arranginglayout}>
         <SearchBar/>
         <RoleFilter/>
