@@ -1,7 +1,7 @@
 import styles from "./Button.module.css"
-function Button({text}) {
+function Button({text,ButtonFunction}) {
   return (
-        <button className={`${styles.buttonsize} ${text==="Reset"?styles.resetButton:""}`} type="button">{text}</button>
+        <button onClick={ButtonFunction} className={`${styles.buttonsize} ${text==="Reset"?styles.resetButton:""}`} type="button">{text}</button>
   )
 }
 
