@@ -1,0 +1,21 @@
+.EachWorkerCard{
+    border-radius: 20px;
+    border-color: rgb(70, 61, 156);
+    padding: 8px;
+    background-color: rgb(70, 61, 156);
+}
+.WorkerPhotos{
+    size: 40px;
+    width: 40px;
+}
+.changeAcordingToConstarains{
+    border-radius: 20px;
+    padding: 8px;
+    width: fit-content;
+}
+.changeHasConstarainsColor{
+    background-color: red;
+}
+.changeColorForHasNoConstarains{
+    background-color: green;
+}

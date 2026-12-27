@@ -8,7 +8,7 @@ function WorkerList() {
         {/*Displays the worker list title*/}
         <h2 className={styles.workerListTitle}> worker list </h2>
         {workers.map(worker=>{
-            return <WorkerCard 
+            return <WorkerCard
             key={worker.id}
             fullName={worker.fullName}
             email={worker.email}
@@ -17,7 +17,7 @@ function WorkerList() {
             hasConstarains={worker.hasConstraints}/>
         })}
     </section>
-    )
+    );
 }
 
 export default WorkerList
