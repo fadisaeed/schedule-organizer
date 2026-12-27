@@ -3,11 +3,11 @@ import SearchBar from './SearchBarr'
 import SortSelect from './sortSelect'
 import styles from './Filters.module.css'
 import Button from './Button'
-function Filters() {
+function Filters({searchText,onSearchChange}) {
   return (
     <section>
         <div className={styles.arranginglayout}>
-        <SearchBar/>
+        <SearchBar searchText={searchText} onSearchChange={onSearchChange}/>
         <RoleFilter/>
         <SortSelect/>
         <Button text="Reset"/>

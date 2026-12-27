@@ -7,13 +7,22 @@ import workers from './data/workers.js'
 import Filters from './components/Filters.jsx'
 //rendering the main app
 function App() {
-  const [workerList,setWorkerList]=useState(workers);
+  const [searchText,onSearchChange]=useState("");
+  let fillteredArr=[...workers];
+  function filtering()
+  {
+    if(searchText!=="")
+    {
+      fillteredArr=fillteredArr.filter(worker=>worker.fullName.toLowerCase().trim().includes(searchText.toLowerCase().trim()));
+    }
+      return fillteredArr;
+  }
   return (
     <>
     <Header/>
     <main className="container">
-    <Filters/>
-    <WorkerList/>
+    <Filters searchText={searchText} onSearchChange={onSearchChange}/>
+    <WorkerList workerArr={filtering()}/>
     </main>
     <Footer/>
     </>

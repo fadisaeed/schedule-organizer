@@ -1,13 +1,12 @@
 import styles from './WorkerList.module.css'
-import workers from '../data/workers'
 import WorkerCard from './WorkerCard'
 // Displays the worker list section
-function WorkerList() {
+function WorkerList({workerArr}) {
     return (
     <section className={styles.WorkerListSection}>
         {/*Displays the worker list title*/}
         <h2 className={styles.workerListTitle}> worker list </h2>
-        {workers.map(worker=>{
+        {workerArr.map(worker=>{
             return <WorkerCard 
             key={worker.id}
             fullName={worker.fullName}
