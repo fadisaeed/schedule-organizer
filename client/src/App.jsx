@@ -56,7 +56,7 @@ function App() {
     <Header/>
     <main className="container">
     <Filters searchText={searchText} onSearchChange={onSearchChange} SelectedRole={SelectedRole} OnSelectedRoleChange={OnSelectedRoleChange} SelectedSort={SelectedSort} OnSelectedSortChange={OnSelectedSortChange} ButtonFunction={resetAll}/>
-    <WorkerList workerArr={filtering()}/>
+    <WorkerList workerArr={filtering()} WorkersListCount={workerList.length}/>
     </main>
     <Footer/>
     </>
