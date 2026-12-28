@@ -10,7 +10,7 @@ function WorkerCard( {id,fullName,email,phoneNumber,role,hasConstarains} ) {
         <p>{email}</p>
         <p>{phoneNumber}</p>
         <p>{role}</p>
-        <p className={`${style.changeAcordingToConstarains} ${hasConstarains ? style.changeHasConstarainsColor : style.changeColorForHasNoConstarains}`}> {hasConstarains ? "has constarains" : "doesn't have constarains"} </p>
+        <p className={`${style.changeAcordingToConstarains} ${hasConstarains ? style.changeHasConstarainsColor : style.changeColorForHasNoConstarains}`}> {hasConstarains ? "has constarains" : "no constarains"} </p>
     </div>
   );
 }
