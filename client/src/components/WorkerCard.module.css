@@ -3,6 +3,7 @@
     border-color: rgb(70, 61, 156);
     padding: 8px;
     background-color: rgb(70, 61, 156);
+    width: 200px;
 }
 .WorkerPhotos{
     size: 40px;
@@ -15,7 +16,9 @@
 }
 .changeHasConstarainsColor{
     background-color: red;
+    width: fit-content;
 }
 .changeColorForHasNoConstarains{
     background-color: green;
+    width: fit-content;
 }

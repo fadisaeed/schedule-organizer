@@ -3,7 +3,7 @@ function WorkerCard( {id,fullName,email,phoneNumber,role,hasConstarains} ) {
   return (
     <div className={style.EachWorkerCard}>
       <img
-        src={`/eachWorkerPhoto/userIcon.jpg`}
+        src={`/eachWorkerPhoto/user.png`}
         className={style.WorkerPhotos}/>
         <p>{id}</p>
         <p className={style.workerName}>{fullName}</p>
