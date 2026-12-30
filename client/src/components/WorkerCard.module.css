@@ -6,9 +6,6 @@
     width: 220px;
     height: fit-content;
 }
-.EachWorkerCard:hover{
-}
-
 .WorkerPhotos{
     size: 40px;
     width: 30%;
@@ -33,4 +30,11 @@
 .gaping{
     display: flex;
     margin-left: auto;
+}
+
+.hasConstarainsColor{
+    border: 5px solid rgb(255, 0, 0);
+}
+.doesnotConstarainsColor{
+    border: 5px solid rgb(0, 255, 0);
 }

@@ -1,7 +1,7 @@
 import styles from './WorkerList.module.css'
 import WorkerCard from './WorkerCard'
 // Displays the worker list section
-function WorkerList({workerArr,WorkersListCount}) {
+function WorkerList({workerArr,WorkersListCount,toggleConstraints,deleteWorker,onDeleteClicked,WorkerIDChanged}) {
     return (
     <section className={styles.WorkerListSection}>
         {/*Displays the worker list title*/}
@@ -10,12 +10,18 @@ function WorkerList({workerArr,WorkersListCount}) {
         {workerArr.length===0? <p className={styles.noWorkerFouneMessage}>No workers found</p>:""}
         {workerArr.map(worker=>{
             return <WorkerCard 
+            id={worker.id}
             key={worker.id}
             fullName={worker.fullName}
             email={worker.email}
             phoneNumber={worker.phoneNumber}
             role={worker.role}
-            hasConstarains={worker.hasConstraints}/>
+            hasConstarains={worker.hasConstraints}
+            toggleConstraints={toggleConstraints}
+            deleteWorker={deleteWorker}
+            onDeleteClicked={onDeleteClicked}
+            WorkerIDChanged={WorkerIDChanged}
+            />
         })}
     </section>
     );

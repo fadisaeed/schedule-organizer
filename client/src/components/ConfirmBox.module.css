@@ -1,0 +1,49 @@
+.box {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+
+    width: 400px;
+    max-width: calc(100% - 32px);
+    box-sizing: border-box;
+    padding: 30px;
+
+    background-color: white;
+    border: 2px solid rgb(0, 0, 90);
+    border-radius: 15px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.box h1 {
+    color: rgb(0, 0, 90);
+    font-size: 26px;
+    margin: 0;
+}
+
+.box p {
+    color: #444;
+    font-size: 17px;
+    margin: 10px 0;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.buttons button {
+    width: 100px;
+    height: 40px;
+    cursor: pointer;
+}

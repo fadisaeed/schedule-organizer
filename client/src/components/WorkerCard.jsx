@@ -1,20 +1,26 @@
 import style from './WorkerCard.module.css'
-function WorkerCard( {id,fullName,email,phoneNumber,role,hasConstarains} ) {
+import Button from './Button'
+function WorkerCard({id,fullName,email,phoneNumber,role,hasConstarains,toggleConstraints,onDeleteClicked,WorkerIDChanged}) {
+  function deleteClicked()
+  {
+    onDeleteClicked(true);
+    WorkerIDChanged(id);
+  }
   return (
-    
-    <div className={style.EachWorkerCard}>
+    <div className={`${style.EachWorkerCard} ${hasConstarains?style.hasConstarainsColor:style.doesnotConstarainsColor}`}>
       <div className={style.gaping}>
         <img
         src={`/eachWorkerPhoto/user.png`}
         className={style.WorkerPhotos}/>
-        <p className={`${style.changeAcordingToConstarains} ${hasConstarains ? style.changeHasConstarainsColor : style.changeColorForHasNoConstarains}`}> {hasConstarains ? "Unavailable" : "Available"} </p>
+        <Button text={hasConstarains ? "Unavailable" : "Available"} ButtonFunction={()=>toggleConstraints(id)}> {hasConstarains ? "Unavailable" : "Available"} </Button>
       </div>
         <p>{id}</p>
         <p className={style.workerName}>{fullName}</p>
         <p>{email}</p>
         <p>{phoneNumber}</p>
         <p>{role}</p>
-    </div>
+        <Button text={"Delete"} ButtonFunction={deleteClicked}>Delete</Button>
+      </div>
   );
 }
 
