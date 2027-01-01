@@ -7,12 +7,21 @@ function Button({text,ButtonFunction}) {
       CSSclass=styles.resetButton;
     else if(text==="Unavailable"||text==="Delete")
       CSSclass=styles.deleteAndUnavailable;
-    else if(text==="Available"||text==="Add")
+    else if(text==="Available"||text==="Add Worker")
       CSSclass=styles.available;
     return CSSclass;
   }
+  function actionChoosing()
+  {
+    let action="";
+    if(text==="Add Worker")
+      action="submit";
+    else
+      action="button"
+    return action;
+  }
   return (
-        <button onClick={ButtonFunction} className={`${styles.buttonsize} ${colorChoosing()}`} type="button">{text}</button>
+        <button onClick={ButtonFunction} className={`${styles.buttonsize} ${colorChoosing()}`} type={actionChoosing()}>{text}</button>
   )
 }
 

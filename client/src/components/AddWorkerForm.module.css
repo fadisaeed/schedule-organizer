@@ -1,0 +1,61 @@
+.form {
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    background-color: rgb(200, 200, 200);
+    border-radius: 10px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.form h1 {
+    grid-column: 1 / -1;
+    color: rgb(0, 0, 90);
+    margin: 0 0 10px;
+    font-size: 28px;
+}
+
+.fill {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.fill label {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.fill input,
+.fill select {
+    width: 100%;
+    height: 35px;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid gray;
+    box-sizing: border-box;
+}
+
+.form > button {
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    .form {
+        grid-template-columns: 1fr;
+    }
+}
+.fill p {
+    color: #dc2626;
+    font-size: 13px;
+    margin: 0;
+    font-weight: normal;
+}
+.WorkerAdded{
+    color: green;
+}
+.WorkerNotAdded{
+    color: red;
+}
